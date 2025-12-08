@@ -9,7 +9,7 @@ gem 'mysql2'
 gem 'redis'
 
 # Use Sidekiq as the background job processor (for async chat/message creation)
-gem 'sidekiq', '~> 7.3'
+gem 'sidekiq', '~> 8.0'
 
 # Sidekiq-scheduler allows us to run recurring background jobs using cron syntax
 gem 'sidekiq-scheduler', '~> 6.0'
